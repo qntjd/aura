@@ -8,17 +8,6 @@
   <img src="docs/images/aura-orb-states.png" width="860" alt="AURA 상태별 화면 (대기·듣기·생각·말하기)">
 </p>
 
-<table>
-  <tr>
-    <td><img src="docs/images/route-hologram-desktop.png" alt="홀로그램 경로 카드"></td>
-    <td><img src="docs/images/route-nav-preview.png" alt="3D 따라가기 모드"></td>
-  </tr>
-  <tr>
-    <td align="center">경로를 물으면 구체가 작아지고 홀로그램 경로 카드가 투사됨</td>
-    <td align="center">3D 따라가기 모드 (진행 방향이 위로 오는 홀로그램 바닥)</td>
-  </tr>
-</table>
-
 ---
 
 ## 주요 기능
