@@ -1,0 +1,192 @@
+{
+ "각산": {
+  "official": "각산",
+  "en": "Gaksan",
+  "aliases": []
+ },
+ "교대": {
+  "official": "교대",
+  "en": "National University Of Education",
+  "aliases": []
+ },
+ "대곡": {
+  "official": "대곡(정부대구청사)",
+  "en": "Daegok(Central Gov't Office-Daegu)",
+  "aliases": [
+   "정부대구청사"
+  ]
+ },
+ "대구역": {
+  "official": "대구역",
+  "en": "Daegu Station",
+  "aliases": []
+ },
+ "대구한의대병원": {
+  "official": "대구한의대병원",
+  "en": "Daegu Haany University Hospital",
+  "aliases": []
+ },
+ "대명": {
+  "official": "대명",
+  "en": "Daemyeong",
+  "aliases": []
+ },
+ "동구청": {
+  "official": "동구청(큰고개)",
+  "en": "Dong-gu Office(Keungogae)",
+  "aliases": [
+   "큰고개"
+  ]
+ },
+ "동대구역": {
+  "official": "동대구역",
+  "en": "Dongdaegu Station",
+  "aliases": []
+ },
+ "동촌": {
+  "official": "동촌",
+  "en": "Dongchon(Dongchon Resort)",
+  "aliases": []
+ },
+ "명덕": {
+  "official": "명덕(2.28민주운동기념회관)",
+  "en": "Myeongdeok(The 2‧28 Movement for Democracy museum)",
+  "aliases": [
+   "2.28민주운동기념회관"
+  ]
+ },
+ "반야월": {
+  "official": "반야월",
+  "en": "Banyawol",
+  "aliases": []
+ },
+ "반월당": {
+  "official": "반월당",
+  "en": "Banwoldang",
+  "aliases": []
+ },
+ "방촌": {
+  "official": "방촌",
+  "en": "Bangchon",
+  "aliases": []
+ },
+ "부호": {
+  "official": "부호",
+  "en": "Buho(Kyungil University･Hosan University)",
+  "aliases": []
+ },
+ "상인": {
+  "official": "상인",
+  "en": "Sangin",
+  "aliases": []
+ },
+ "서부정류장": {
+  "official": "서부정류장(관문시장)",
+  "en": "Seobu Bus Terminal(Gwanmun Market)",
+  "aliases": [
+   "관문시장",
+   "성당못"
+  ]
+ },
+ "설화명곡": {
+  "official": "설화명곡",
+  "en": "Seolhwa·Myeonggok",
+  "aliases": []
+ },
+ "송현": {
+  "official": "송현",
+  "en": "Songhyeon",
+  "aliases": []
+ },
+ "신기": {
+  "official": "신기",
+  "en": "Singi",
+  "aliases": []
+ },
+ "신천": {
+  "official": "신천(경북대입구)",
+  "en": "Sincheon(Kyungpook Nat'l Univ.)",
+  "aliases": [
+   "경북대입구"
+  ]
+ },
+ "아양교": {
+  "official": "아양교",
+  "en": "Ayanggyo (Daegu Int'l Airport)",
+  "aliases": []
+ },
+ "안심": {
+  "official": "안심(혁신도시.첨복단지)",
+  "en": "Ansim(Innovation city · High-techMedical Complex)",
+  "aliases": [
+   "첨복단지",
+   "혁신도시",
+   "혁신도시.첨복단지"
+  ]
+ },
+ "안지랑": {
+  "official": "안지랑",
+  "en": "Anjirang",
+  "aliases": []
+ },
+ "영대병원": {
+  "official": "영대병원",
+  "en": "Yeungnam University Hospital",
+  "aliases": []
+ },
+ "용계": {
+  "official": "용계",
+  "en": "Yonggye",
+  "aliases": []
+ },
+ "월배": {
+  "official": "월배",
+  "en": "Wolbae",
+  "aliases": []
+ },
+ "월촌": {
+  "official": "월촌",
+  "en": "Wolchon",
+  "aliases": []
+ },
+ "율하": {
+  "official": "율하",
+  "en": "Yulha",
+  "aliases": []
+ },
+ "중앙로": {
+  "official": "중앙로",
+  "en": "Jungangno Station",
+  "aliases": []
+ },
+ "진천": {
+  "official": "진천",
+  "en": "Jincheon",
+  "aliases": []
+ },
+ "칠성시장": {
+  "official": "칠성시장",
+  "en": "Chilseong Market",
+  "aliases": []
+ },
+ "하양": {
+  "official": "하양",
+  "en": "Hayang(Daegu Catholic University)",
+  "aliases": []
+ },
+ "해안": {
+  "official": "해안",
+  "en": "Haean",
+  "aliases": []
+ },
+ "현충로": {
+  "official": "현충로",
+  "en": "Hyeonchungno station",
+  "aliases": []
+ },
+ "화원": {
+  "official": "화원",
+  "en": "Hwawon",
+  "aliases": []
+ }
+}

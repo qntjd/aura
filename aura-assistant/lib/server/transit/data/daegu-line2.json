@@ -1,0 +1,251 @@
+{
+ "line": 2,
+ "source": "daegu-line2-timetable-down.csv",
+ "stations": [
+  {
+   "name": "문양",
+   "official": "문양",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 0,
+   "toNextSec": 205
+  },
+  {
+   "name": "다사",
+   "official": "다사",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 95
+  },
+  {
+   "name": "대실",
+   "official": "대실",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 100
+  },
+  {
+   "name": "강창",
+   "official": "강창",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 95
+  },
+  {
+   "name": "계명대",
+   "official": "계명대",
+   "en": "",
+   "aliases": [
+    "계명대학교"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 100
+  },
+  {
+   "name": "성서산업단지",
+   "official": "성서산업단지",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "이곡",
+   "official": "이곡",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 110
+  },
+  {
+   "name": "용산",
+   "official": "용산",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "죽전",
+   "official": "죽전",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "감삼",
+   "official": "감삼",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "두류",
+   "official": "두류",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "내당",
+   "official": "내당",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "반고개",
+   "official": "반고개",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "청라언덕",
+   "official": "청라언덕",
+   "en": "",
+   "aliases": [
+    "신남"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 90
+  },
+  {
+   "name": "반월당",
+   "official": "반월당",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 85
+  },
+  {
+   "name": "경대병원",
+   "official": "경대병원",
+   "en": "",
+   "aliases": [
+    "경북대병원"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 100
+  },
+  {
+   "name": "대구은행",
+   "official": "대구은행",
+   "en": "",
+   "aliases": [
+    "iM뱅크",
+    "아이엠뱅크"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 85
+  },
+  {
+   "name": "범어",
+   "official": "범어",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "수성구청",
+   "official": "수성구청",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "만촌",
+   "official": "만촌",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 85
+  },
+  {
+   "name": "담티",
+   "official": "담티",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 125
+  },
+  {
+   "name": "연호",
+   "official": "연호",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "수성알파시티",
+   "official": "수성알파시티",
+   "en": "",
+   "aliases": [
+    "대공원"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 100
+  },
+  {
+   "name": "고산",
+   "official": "고산",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 90
+  },
+  {
+   "name": "신매",
+   "official": "신매",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 90
+  },
+  {
+   "name": "사월",
+   "official": "사월",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 95
+  },
+  {
+   "name": "정평",
+   "official": "정평",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 90
+  },
+  {
+   "name": "임당",
+   "official": "임당",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 100
+  },
+  {
+   "name": "영남대",
+   "official": "영남대",
+   "en": "",
+   "aliases": [
+    "영남대학교"
+   ],
+   "dwellSec": 0,
+   "toNextSec": 0
+  }
+ ]
+}

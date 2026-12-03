@@ -1,0 +1,258 @@
+{
+ "line": 3,
+ "source": "daegu-line3-timetable-down.csv",
+ "stations": [
+  {
+   "name": "칠곡경대병원",
+   "official": "칠곡경대병원",
+   "en": "",
+   "aliases": [
+    "칠곡경북대병원"
+   ],
+   "dwellSec": 0,
+   "toNextSec": 70
+  },
+  {
+   "name": "학정",
+   "official": "학정",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 70
+  },
+  {
+   "name": "팔거",
+   "official": "팔거",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 65
+  },
+  {
+   "name": "동천",
+   "official": "동천",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 65
+  },
+  {
+   "name": "칠곡운암",
+   "official": "칠곡운암",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 65
+  },
+  {
+   "name": "구암",
+   "official": "구암",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 65
+  },
+  {
+   "name": "태전",
+   "official": "태전",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 85
+  },
+  {
+   "name": "매천",
+   "official": "매천",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 100
+  },
+  {
+   "name": "매천시장",
+   "official": "매천시장",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 70
+  },
+  {
+   "name": "팔달",
+   "official": "팔달",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "공단",
+   "official": "공단",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "만평",
+   "official": "만평",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 60
+  },
+  {
+   "name": "팔달시장",
+   "official": "팔달시장",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 60
+  },
+  {
+   "name": "원대",
+   "official": "원대",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 85
+  },
+  {
+   "name": "북구청",
+   "official": "북구청",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 95
+  },
+  {
+   "name": "달성공원",
+   "official": "달성공원",
+   "en": "",
+   "aliases": [
+    "달성"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 60
+  },
+  {
+   "name": "서문시장",
+   "official": "서문시장",
+   "en": "",
+   "aliases": [
+    "서문"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 60
+  },
+  {
+   "name": "청라언덕",
+   "official": "청라언덕",
+   "en": "",
+   "aliases": [
+    "신남"
+   ],
+   "dwellSec": 30,
+   "toNextSec": 95
+  },
+  {
+   "name": "남산",
+   "official": "남산",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 80
+  },
+  {
+   "name": "명덕",
+   "official": "명덕",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 30,
+   "toNextSec": 95
+  },
+  {
+   "name": "건들바위",
+   "official": "건들바위",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 60
+  },
+  {
+   "name": "대봉교",
+   "official": "대봉교",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "수성시장",
+   "official": "수성시장",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 95
+  },
+  {
+   "name": "수성구민운동장",
+   "official": "수성구민운동장",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 70
+  },
+  {
+   "name": "어린이세상",
+   "official": "어린이세상",
+   "en": "",
+   "aliases": [
+    "어린이회관"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 60
+  },
+  {
+   "name": "황금",
+   "official": "황금",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "수성못",
+   "official": "수성못",
+   "en": "",
+   "aliases": [
+    "수성유원지"
+   ],
+   "dwellSec": 25,
+   "toNextSec": 105
+  },
+  {
+   "name": "지산",
+   "official": "지산",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 75
+  },
+  {
+   "name": "범물",
+   "official": "범물",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 25,
+   "toNextSec": 85
+  },
+  {
+   "name": "용지",
+   "official": "용지",
+   "en": "",
+   "aliases": [],
+   "dwellSec": 0,
+   "toNextSec": 0
+  }
+ ]
+}

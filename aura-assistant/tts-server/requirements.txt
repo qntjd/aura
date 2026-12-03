@@ -1,0 +1,5 @@
+# Install torch first (see README)
+coqui-tts[ko]>=0.24
+fastapi>=0.110
+uvicorn>=0.29
+numpy

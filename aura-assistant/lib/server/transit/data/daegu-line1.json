@@ -1,0 +1,406 @@
+{
+ "line": 1,
+ "source": "daegu-line1-sections.csv",
+ "stations": [
+  {
+   "code": "115",
+   "name": "설화명곡",
+   "official": "설화명곡",
+   "en": "Seolhwa·Myeonggok",
+   "aliases": [],
+   "km": -2.675,
+   "dwellSec": 0,
+   "toNextSec": 110,
+   "turnback": true
+  },
+  {
+   "code": "116",
+   "name": "화원",
+   "official": "화원",
+   "en": "Hwawon",
+   "aliases": [],
+   "km": -1.453,
+   "dwellSec": 25,
+   "toNextSec": 110,
+   "turnback": false
+  },
+  {
+   "code": "117",
+   "name": "대곡",
+   "official": "대곡(정부대구청사)",
+   "en": "Daegok(Central Gov't Office-Daegu)",
+   "aliases": [
+    "정부대구청사"
+   ],
+   "km": -0.19,
+   "dwellSec": 25,
+   "toNextSec": 100,
+   "turnback": false
+  },
+  {
+   "code": "118",
+   "name": "진천",
+   "official": "진천",
+   "en": "Jincheon",
+   "aliases": [],
+   "km": 0.84,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "119",
+   "name": "월배",
+   "official": "월배",
+   "en": "Wolbae",
+   "aliases": [],
+   "km": 1.59,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "120",
+   "name": "상인",
+   "official": "상인",
+   "en": "Sangin",
+   "aliases": [],
+   "km": 2.34,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": false
+  },
+  {
+   "code": "121",
+   "name": "월촌",
+   "official": "월촌",
+   "en": "Wolchon",
+   "aliases": [],
+   "km": 3.2,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": false
+  },
+  {
+   "code": "122",
+   "name": "송현",
+   "official": "송현",
+   "en": "Songhyeon",
+   "aliases": [],
+   "km": 4.19,
+   "dwellSec": 25,
+   "toNextSec": 75,
+   "turnback": false
+  },
+  {
+   "code": "123",
+   "name": "서부정류장",
+   "official": "서부정류장(관문시장)",
+   "en": "Seobu Bus Terminal(Gwanmun Market)",
+   "aliases": [
+    "관문시장",
+    "성당못"
+   ],
+   "km": 5.04,
+   "dwellSec": 25,
+   "toNextSec": 75,
+   "turnback": false
+  },
+  {
+   "code": "124",
+   "name": "대명",
+   "official": "대명",
+   "en": "Daemyeong",
+   "aliases": [],
+   "km": 5.84,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "125",
+   "name": "안지랑",
+   "official": "안지랑",
+   "en": "Anjirang",
+   "aliases": [],
+   "km": 6.59,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": false
+  },
+  {
+   "code": "126",
+   "name": "현충로",
+   "official": "현충로",
+   "en": "Hyeonchungno station",
+   "aliases": [],
+   "km": 7.32,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "127",
+   "name": "영대병원",
+   "official": "영대병원",
+   "en": "Yeungnam University Hospital",
+   "aliases": [],
+   "km": 8.05,
+   "dwellSec": 25,
+   "toNextSec": 85,
+   "turnback": false
+  },
+  {
+   "code": "128",
+   "name": "교대",
+   "official": "교대",
+   "en": "National University Of Education",
+   "aliases": [],
+   "km": 8.89,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "129",
+   "name": "명덕",
+   "official": "명덕(2.28민주운동기념회관)",
+   "en": "Myeongdeok(The 2‧28 Movement for Democracy museum)",
+   "aliases": [
+    "2.28민주운동기념회관"
+   ],
+   "km": 9.65,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "130",
+   "name": "반월당",
+   "official": "반월당",
+   "en": "Banwoldang",
+   "aliases": [],
+   "km": 10.41,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "131",
+   "name": "중앙로",
+   "official": "중앙로",
+   "en": "Jungangno Station",
+   "aliases": [],
+   "km": 11.135,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": false
+  },
+  {
+   "code": "132",
+   "name": "대구역",
+   "official": "대구역",
+   "en": "Daegu Station",
+   "aliases": [],
+   "km": 11.86,
+   "dwellSec": 25,
+   "toNextSec": 75,
+   "turnback": false
+  },
+  {
+   "code": "133",
+   "name": "칠성시장",
+   "official": "칠성시장",
+   "en": "Chilseong Market",
+   "aliases": [],
+   "km": 12.6,
+   "dwellSec": 25,
+   "toNextSec": 95,
+   "turnback": false
+  },
+  {
+   "code": "134",
+   "name": "신천",
+   "official": "신천(경북대입구)",
+   "en": "Sincheon(Kyungpook Nat'l Univ.)",
+   "aliases": [
+    "경북대입구"
+   ],
+   "km": 13.835,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": false
+  },
+  {
+   "code": "135",
+   "name": "동대구역",
+   "official": "동대구역",
+   "en": "Dongdaegu Station",
+   "aliases": [],
+   "km": 14.74,
+   "dwellSec": 25,
+   "toNextSec": 70,
+   "turnback": false
+  },
+  {
+   "code": "136",
+   "name": "동구청",
+   "official": "동구청(큰고개)",
+   "en": "Dong-gu Office(Keungogae)",
+   "aliases": [
+    "큰고개"
+   ],
+   "km": 15.59,
+   "dwellSec": 25,
+   "toNextSec": 75,
+   "turnback": false
+  },
+  {
+   "code": "137",
+   "name": "아양교",
+   "official": "아양교",
+   "en": "Ayanggyo (Daegu Int'l Airport)",
+   "aliases": [],
+   "km": 16.425,
+   "dwellSec": 25,
+   "toNextSec": 100,
+   "turnback": false
+  },
+  {
+   "code": "138",
+   "name": "동촌",
+   "official": "동촌",
+   "en": "Dongchon(Dongchon Resort)",
+   "aliases": [],
+   "km": 17.47,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": false
+  },
+  {
+   "code": "139",
+   "name": "해안",
+   "official": "해안",
+   "en": "Haean",
+   "aliases": [],
+   "km": 18.39,
+   "dwellSec": 25,
+   "toNextSec": 90,
+   "turnback": false
+  },
+  {
+   "code": "140",
+   "name": "방촌",
+   "official": "방촌",
+   "en": "Bangchon",
+   "aliases": [],
+   "km": 19.44,
+   "dwellSec": 25,
+   "toNextSec": 85,
+   "turnback": false
+  },
+  {
+   "code": "141",
+   "name": "용계",
+   "official": "용계",
+   "en": "Yonggye",
+   "aliases": [],
+   "km": 20.54,
+   "dwellSec": 25,
+   "toNextSec": 100,
+   "turnback": false
+  },
+  {
+   "code": "142",
+   "name": "율하",
+   "official": "율하",
+   "en": "Yulha",
+   "aliases": [],
+   "km": 21.76,
+   "dwellSec": 25,
+   "toNextSec": 85,
+   "turnback": false
+  },
+  {
+   "code": "143",
+   "name": "신기",
+   "official": "신기",
+   "en": "Singi",
+   "aliases": [],
+   "km": 22.79,
+   "dwellSec": 25,
+   "toNextSec": 85,
+   "turnback": false
+  },
+  {
+   "code": "144",
+   "name": "반야월",
+   "official": "반야월",
+   "en": "Banyawol",
+   "aliases": [],
+   "km": 23.8,
+   "dwellSec": 25,
+   "toNextSec": 80,
+   "turnback": true
+  },
+  {
+   "code": "145",
+   "name": "각산",
+   "official": "각산",
+   "en": "Gaksan",
+   "aliases": [],
+   "km": 24.79,
+   "dwellSec": 25,
+   "toNextSec": 85,
+   "turnback": false
+  },
+  {
+   "code": "146",
+   "name": "안심",
+   "official": "안심(혁신도시.첨복단지)",
+   "en": "Ansim(Innovation city · High-techMedical Complex)",
+   "aliases": [
+    "첨복단지",
+    "혁신도시",
+    "혁신도시.첨복단지"
+   ],
+   "km": 25.72,
+   "dwellSec": 25,
+   "toNextSec": 140,
+   "turnback": true
+  },
+  {
+   "code": "147",
+   "name": "대구한의대병원",
+   "official": "대구한의대병원",
+   "en": "Daegu Haany University Hospital",
+   "aliases": [],
+   "km": 27.32,
+   "dwellSec": 25,
+   "toNextSec": 360,
+   "turnback": false
+  },
+  {
+   "code": "148",
+   "name": "부호",
+   "official": "부호",
+   "en": "Buho(Kyungil University･Hosan University)",
+   "aliases": [],
+   "km": 33.22,
+   "dwellSec": 25,
+   "toNextSec": 145,
+   "turnback": false
+  },
+  {
+   "code": "149",
+   "name": "하양",
+   "official": "하양",
+   "en": "Hayang(Daegu Catholic University)",
+   "aliases": [],
+   "km": 34.92,
+   "dwellSec": 25,
+   "toNextSec": 0,
+   "turnback": true
+  }
+ ]
+}

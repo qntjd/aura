@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+/data
+.env
+.env*.local
+
+tts-server/.venv/
+__pycache__/
+tts-server/voices/*.wav

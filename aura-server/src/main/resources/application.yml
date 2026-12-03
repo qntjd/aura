@@ -1,0 +1,27 @@
+server:
+  port: 8080
+
+spring:
+  application.name: aura-server
+  config.import: optional:file:.env[.properties]
+  datasource:
+    url: jdbc:h2:file:./data/aura;AUTO_SERVER=TRUE
+    username: sa
+    password:
+  jpa:
+    hibernate.ddl-auto: update
+    open-in-view: false
+  h2.console.enabled: false
+
+aura:
+  anthropic:
+    api-key: ${ANTHROPIC_API_KEY:}          
+    base-url: ${ANTHROPIC_BASE_URL:https://api.anthropic.com}
+    version: "2023-06-01"                   
+    max-tokens: ${AURA_MAX_TOKENS:1024}
+  agent:
+    history-limit: 20       
+    max-tool-rounds: 6      
+    max-memories-in-prompt: 120
+  cors:
+    allowed-origins: ${AURA_CORS_ORIGINS:http://localhost:3000}

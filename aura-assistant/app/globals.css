@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", system-ui, sans-serif;
+  --font-display: "Space Grotesk", "Noto Sans KR", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-ink: #03050a;
+  --color-fg: #dce6fb;
+  --color-mute: #7c89a6;
+  --color-line: rgb(150 175 230 / 0.14);
+}
+
+:root {
+  --accent: #3aa8ff;
+  --accent-2: #6a5cff;
+  color-scheme: dark;
+}
+:root[data-state="listening"] { --accent: #2ee0f5; --accent-2: #19e0ad; }
+:root[data-state="thinking"]  { --accent: #a77bff; --accent-2: #ef5acb; }
+:root[data-state="speaking"]  { --accent: #ffad4d; --accent-2: #ff6a4d; }
+
+html, body { background: var(--color-ink); color: var(--color-fg); }
+body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; overflow: hidden; }
+
+/* 상태 색이 부드럽게 바뀌도록 */
+@property --accent { syntax: "<color>"; inherits: true; initial-value: #3aa8ff; }
+@property --accent-2 { syntax: "<color>"; inherits: true; initial-value: #6a5cff; }
+:root { transition: --accent 0.6s ease, --accent-2 0.6s ease; }
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* HUD 모서리 괄호 */
+.brackets::before, .brackets::after {
+  content: ""; position: absolute; width: 14px; height: 14px; pointer-events: none;
+  border-color: color-mix(in oklab, var(--accent) 70%, transparent);
+}
+.brackets::before { top: -1px; left: -1px; border-top: 1px solid; border-left: 1px solid; }
+.brackets::after { bottom: -1px; right: -1px; border-bottom: 1px solid; border-right: 1px solid; }
+
+/* 첫 화면: 뇌가 모인 뒤 UI 등장 */
+.reveal { opacity: 0; transform: translateY(8px); animation: reveal 0.8s cubic-bezier(.2,.7,.2,1) forwards; }
+@keyframes reveal { to { opacity: 1; transform: none; } }
+
+/* 마이크 버튼 맥동 */
+.mic-ring { position: absolute; inset: -6px; border-radius: 9999px; border: 1px solid var(--accent); opacity: 0; }
+[data-live="true"] .mic-ring { animation: ping 1.6s cubic-bezier(0,0,.2,1) infinite; }
+[data-live="true"] .mic-ring.r2 { animation-delay: 0.8s; }
+@keyframes ping { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(1.7); opacity: 0; } }
+
+.dot-pulse span { display: inline-block; width: 4px; height: 4px; margin: 0 2px; border-radius: 9999px; background: var(--accent); animation: dp 1s infinite ease-in-out; }
+.dot-pulse span:nth-child(2) { animation-delay: .15s; }
+.dot-pulse span:nth-child(3) { animation-delay: .3s; }
+@keyframes dp { 0%, 80%, 100% { opacity: .25; transform: scale(.8); } 40% { opacity: 1; transform: scale(1.2); } }
+
+.scroll-thin { scrollbar-width: thin; scrollbar-color: rgb(150 175 230 / 0.2) transparent; }
+
+/* WebGL 실패 시 대체 오브 */
+.fallback-orb {
+  position: fixed; left: 50%; top: 30%; width: 260px; height: 260px; translate: -50% -50%;
+  border-radius: 9999px; z-index: 0;
+  background: radial-gradient(circle at 45% 40%, color-mix(in oklab, var(--accent) 60%, white 10%), transparent 62%),
+              radial-gradient(circle, color-mix(in oklab, var(--accent-2) 40%, transparent), transparent 70%);
+  filter: blur(6px); animation: breathe 3s ease-in-out infinite;
+}
+@media (min-width: 1024px) { .fallback-orb { left: calc((100% - min(440px, 34vw) - 24px) / 2); top: 46%; } }
+@keyframes breathe { 50% { scale: 1.08; opacity: .85; } }
+
+/* 헤더 위치 표시의 살아 있는 점 */
+.loc-dot { width: 5px; height: 5px; border-radius: 9999px; background: var(--accent); box-shadow: 0 0 6px var(--accent); animation: dp 2s ease-in-out infinite; flex-shrink: 0; }
+
+/* ============ 경로 홀로그램 카드 ============ */
+.holo-stage { perspective: 1400px; perspective-origin: 20% 50%; }
+.holo-tilt {
+  --rx: 4deg; --ry: -16deg; --gx: 50%;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx)) rotateY(var(--ry));
+  animation: holo-float 7s ease-in-out infinite;
+}
+@media (max-width: 1023px) { .holo-tilt { transform: rotateX(7deg); transform-origin: 50% 100%; animation: none; } }
+@keyframes holo-float { 50% { translate: 0 -8px; } }
+
+.holo-card {
+  transform-style: preserve-3d;
+  background:
+    radial-gradient(120% 60% at 50% 0%, color-mix(in oklab, var(--accent) 16%, transparent), transparent 70%),
+    linear-gradient(180deg, rgb(6 14 26 / 0.62), rgb(4 9 18 / 0.5));
+  border: 1px solid color-mix(in oklab, var(--accent) 55%, transparent);
+  box-shadow:
+    0 0 0 1px color-mix(in oklab, var(--accent) 12%, transparent) inset,
+    0 0 40px -6px color-mix(in oklab, var(--accent) 55%, transparent),
+    0 0 120px -30px var(--accent),
+    inset 0 0 60px -20px color-mix(in oklab, var(--accent) 40%, transparent);
+  backdrop-filter: blur(10px) saturate(140%);
+  animation: holo-in 1.1s steps(1, end) both, holo-rise 0.9s cubic-bezier(.2,.8,.2,1) both;
+}
+/* 투사기가 켜지는 듯한 깜빡임 + 아래에서 위로 그려짐 */
+@keyframes holo-in { 0% { opacity: 0; } 8% { opacity: .7; } 12% { opacity: .1; } 20% { opacity: .9; } 26% { opacity: .35; } 34%, 100% { opacity: 1; } }
+@keyframes holo-rise { from { clip-path: inset(100% 0 0 0 round 44px); filter: brightness(2.2) hue-rotate(-10deg); } to { clip-path: inset(0 0 0 0 round 44px); filter: none; } }
+/* 가끔 흔들리는 신호 */
+.holo-content { animation: holo-glitch 9s steps(1) infinite 2s; }
+@keyframes holo-glitch { 0%, 96.5%, 100% { transform: none; filter: none; } 97% { transform: translateX(3px) skewX(-1.5deg); filter: hue-rotate(25deg) brightness(1.3); } 97.6% { transform: translateX(-2px); } 98.2% { transform: none; } }
+
+/* 깊이: 층마다 앞으로 띄워서 기울일 때 입체감 */
+.holo-z1 { transform: translateZ(14px); }
+.holo-z2 { transform: translateZ(26px); }
+.holo-z3 { transform: translateZ(18px); }
+.holo-content { transform-style: preserve-3d; }
+
+.holo-scan, .holo-sweep, .holo-glare { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; z-index: 2; }
+.holo-scan {
+  background: repeating-linear-gradient(0deg, color-mix(in oklab, var(--accent) 9%, transparent) 0 1px, transparent 1px 3px);
+  mix-blend-mode: screen; opacity: .55;
+  animation: holo-scanmove 6s linear infinite;
+}
+@keyframes holo-scanmove { to { background-position: 0 60px; } }
+.holo-sweep {
+  background: linear-gradient(180deg, transparent 0%, color-mix(in oklab, var(--accent) 22%, transparent) 50%, transparent 100%);
+  background-size: 100% 18%; background-repeat: no-repeat;
+  animation: holo-sweepmove 4.5s cubic-bezier(.45,0,.55,1) infinite 1s; opacity: .7;
+}
+@keyframes holo-sweepmove { from { background-position: 0 -20%; } to { background-position: 0 120%; } }
+.holo-glare { background: radial-gradient(60% 40% at var(--gx, 50%) 0%, rgb(255 255 255 / 0.08), transparent 70%); }
+
+.holo-corner { position: absolute; width: 22px; height: 22px; z-index: 3; pointer-events: none; border-color: var(--accent); filter: drop-shadow(0 0 4px var(--accent)); transform: translateZ(34px); }
+.holo-corner.tl { top: 10px; left: 10px; border-top: 2px solid; border-left: 2px solid; border-top-left-radius: 14px; }
+.holo-corner.tr { top: 10px; right: 10px; border-top: 2px solid; border-right: 2px solid; border-top-right-radius: 14px; }
+.holo-corner.bl { bottom: 10px; left: 10px; border-bottom: 2px solid; border-left: 2px solid; border-bottom-left-radius: 14px; }
+.holo-corner.br { bottom: 10px; right: 10px; border-bottom: 2px solid; border-right: 2px solid; border-bottom-right-radius: 14px; }
+@media (max-width: 1023px) { .holo-corner.bl, .holo-corner.br { display: none; } }
+
+.holo-text { color: var(--accent); text-shadow: 0 0 10px color-mix(in oklab, var(--accent) 70%, transparent); }
+.holo-num { color: rgb(235 245 255); text-shadow: 0 0 18px color-mix(in oklab, var(--accent) 80%, transparent), 0 0 2px #fff; }
+.holo-island { border-color: color-mix(in oklab, var(--accent) 50%, transparent); background: rgb(0 0 0 / 0.5); box-shadow: 0 0 12px -2px var(--accent); }
+.holo-btn { border: 1px solid color-mix(in oklab, var(--accent) 45%, transparent); color: var(--accent); background: rgb(0 10 20 / 0.3); }
+.holo-btn:hover { box-shadow: 0 0 14px -2px var(--accent); }
+.holo-chip { border: 1px solid color-mix(in oklab, var(--accent) 35%, transparent); color: rgb(210 225 245 / 0.8); background: rgb(0 10 20 / 0.25); transition: all .2s; }
+.holo-chip.on, .holo-chip:hover { color: #06101c; background: var(--accent); border-color: var(--accent); box-shadow: 0 0 16px -2px var(--accent); }
+.holo-bar { background: color-mix(in oklab, var(--c) 85%, transparent); color: #06101c; box-shadow: 0 0 12px -3px var(--c), inset 0 1px 0 rgb(255 255 255 / 0.35); }
+.holo-rail { background: var(--c); box-shadow: 0 0 8px var(--c); }
+.holo-live { background: color-mix(in oklab, var(--c) 15%, transparent); color: var(--c); border: 1px solid color-mix(in oklab, var(--c) 35%, transparent); text-shadow: 0 0 8px color-mix(in oklab, var(--c) 60%, transparent); }
+.holo-dot { display: inline-block; width: 6px; height: 6px; margin-right: 6px; border-radius: 9999px; background: currentColor; box-shadow: 0 0 6px currentColor; vertical-align: 1px; animation: dp 1.4s ease-in-out infinite; }
+.holo-goal { border-color: var(--accent); box-shadow: 0 0 14px -2px var(--accent); }
+.holo-foot { border-top: 1px solid color-mix(in oklab, var(--accent) 25%, transparent); }
+.holo-save { color: #06101c; background: var(--accent); box-shadow: 0 0 22px -4px var(--accent); }
+
+/* 카드 안 지도 */
+.holo-map {
+  border: 1px solid color-mix(in oklab, var(--accent) 40%, transparent);
+  background: radial-gradient(80% 90% at 50% 40%, color-mix(in oklab, var(--accent) 10%, transparent), rgb(2 6 14 / 0.75));
+  box-shadow: inset 0 0 30px -10px var(--accent), 0 0 18px -8px var(--accent);
+}
+/* 카카오 지도 타일만 어둡게 반전 + 강조색 톤 (선·점은 그대로) */
+.holo-map-tiles img { filter: invert(1) hue-rotate(180deg) saturate(0.35) brightness(0.62) contrast(1.15) sepia(0.25) hue-rotate(160deg); }
+.holo-map-tiles { opacity: 0.92; }
+.holo-map-scan { position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: repeating-linear-gradient(0deg, color-mix(in oklab, var(--accent) 8%, transparent) 0 1px, transparent 1px 3px),
+              radial-gradient(120% 100% at 50% 50%, transparent 55%, rgb(0 0 0 / 0.55)); }
+.holo-pin { position: relative; width: 10px; height: 10px; border-radius: 9999px; background: var(--c); box-shadow: 0 0 10px var(--c), 0 0 0 2px rgb(4 8 16 / 0.8); }
+.holo-pin.big { width: 13px; height: 13px; }
+.holo-pin span { position: absolute; left: 16px; top: -6px; white-space: nowrap; font: 600 10.5px/1 var(--font-sans, sans-serif); color: #e8f2ff; background: rgb(4 10 20 / 0.8); border: 1px solid color-mix(in oklab, var(--c) 60%, transparent); padding: 3px 5px; border-radius: 6px; }
+.holo-path { animation: path-in 0.8s ease-out both; }
+@keyframes path-in { from { opacity: 0; } }
+.holo-ping { transform-box: fill-box; transform-origin: center; animation: ping 1.6s ease-out infinite; }
+.holo-svg-label { font: 600 9.5px/1 sans-serif; fill: #e8f2ff; paint-order: stroke; stroke: rgb(3 8 16); stroke-width: 3px; }
+.holo-seg { border-radius: 12px; transition: background .2s; }
+.holo-seg.on { background: color-mix(in oklab, var(--accent) 9%, transparent); box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--accent) 30%, transparent); }
+.holo-seg[role="button"]:hover { background: color-mix(in oklab, var(--accent) 5%, transparent); }
+
+/* 지도 버튼 */
+.holo-mapbtn { color: var(--accent); background: rgb(3 8 16 / 0.72); border: 1px solid color-mix(in oklab, var(--accent) 40%, transparent); backdrop-filter: blur(4px); transition: box-shadow .2s; }
+.holo-mapbtn:hover { box-shadow: 0 0 12px -2px var(--accent); }
+.holo-navbtn { color: #06101c; background: var(--accent); box-shadow: 0 0 18px -3px var(--accent); }
+
+/* 따라가기(내비) 모드: 기울어진 홀로그램 바닥 */
+.holo-nav { background: radial-gradient(120% 80% at 50% 70%, rgb(6 16 30 / 0.94), rgb(1 3 8 / 0.97)); backdrop-filter: blur(6px); animation: nav-in .5s ease-out both; }
+@keyframes nav-in { from { opacity: 0; } }
+.holo-nav-stage { perspective: 760px; perspective-origin: 50% 30%; }
+.holo-nav-plane { position: absolute; left: 50%; top: 68%; width: 1800px; height: 1800px; margin: -900px 0 0 -900px; transform: rotateX(58deg); transform-origin: 50% 50%; }
+.holo-nav-plane svg { display: block; }
+.holo-nav-horizon { position: absolute; inset: 0 0 auto 0; height: 46%; pointer-events: none;
+  background: linear-gradient(180deg, rgb(1 3 8) 10%, rgb(1 3 8 / 0.7) 45%, transparent),
+              radial-gradient(60% 30% at 50% 100%, color-mix(in oklab, var(--accent) 18%, transparent), transparent 70%); }
+.holo-me { filter: drop-shadow(0 0 10px var(--accent)); }
+.holo-nav-banner, .holo-nav-bar {
+  background: linear-gradient(180deg, rgb(8 16 30 / 0.82), rgb(4 9 18 / 0.78));
+  border: 1px solid color-mix(in oklab, var(--accent) 45%, transparent);
+  box-shadow: 0 0 30px -10px var(--accent), inset 0 0 30px -18px var(--accent);
+  backdrop-filter: blur(10px);
+}
+.holo-nav-banner.soon { border-color: #f5b544; box-shadow: 0 0 30px -8px #f5b544; }
+.holo-nav-banner.done { border-color: var(--accent); box-shadow: 0 0 40px -6px var(--accent); }
+
+/* 바닥 투사 받침 */
+.holo-base {
+  position: absolute; left: 50%; bottom: -30px; width: 260px; height: 40px; translate: -50% 0;
+  border-radius: 50%; transform: rotateX(72deg) translateZ(-10px);
+  background: radial-gradient(closest-side, color-mix(in oklab, var(--accent) 55%, transparent), transparent);
+  box-shadow: 0 0 40px 6px color-mix(in oklab, var(--accent) 30%, transparent);
+  animation: holo-pulse 2.8s ease-in-out infinite;
+}
+@keyframes holo-pulse { 50% { opacity: .55; } }
+
+/* 구체 → 카드 투사광 */
+.holo-beam { animation: beam-in 1s ease-out both; mix-blend-mode: screen; }
+@keyframes beam-in { 0% { opacity: 0; } 30% { opacity: 1; } 40% { opacity: .3; } 100% { opacity: 1; } }
+.holo-emitter { filter: drop-shadow(0 0 8px var(--accent)); animation: holo-pulse 1.6s ease-in-out infinite; }
+
+/* 막대·구간은 차례로 */
+.route-bar { animation: bar-in 0.5s cubic-bezier(.2,.8,.2,1) both; transform-origin: left; }
+@keyframes bar-in { from { opacity: 0; transform: scaleX(0.2); } }
+.route-seg { animation: seg-in 0.5s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes seg-in { from { opacity: 0; transform: translateX(-10px); filter: blur(3px) brightness(2); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .holo-nav, .holo-path, .holo-ping, .holo-tilt, .holo-card, .holo-content, .holo-scan, .holo-sweep, .holo-base, .holo-beam, .holo-emitter, .route-bar, .route-seg { animation: none; }
+  .reveal { animation-duration: 0.01s; animation-delay: 0s !important; }
+  [data-live="true"] .mic-ring, .fallback-orb, .dot-pulse span { animation: none; }
+}
